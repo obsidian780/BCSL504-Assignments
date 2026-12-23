@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Assignment 2",
+            "type": "process",
+            "command": "C:\\xampp\\php\\php.exe",
+            "args": [
+                "-S",
+                "127.0.0.1:8042"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

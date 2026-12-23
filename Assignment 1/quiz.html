@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz | CyberWise</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="index.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q7 5 3 5Q3 18 12 22Q21 18 21 5Q17 5 12 2Z" fill="currentColor"/><path d="m8 12 3 3 5-6" stroke="white"/></svg>CyberWise</a>
+<nav aria-label="Main"><a href="index.html">Home</a>
+<a href="learn.html">Learn</a>
+<a href="quiz.html" aria-current="page">Quiz</a>
+</nav>
+</div></header>
+<main class="wrap">
+<div class="narrow"><small>Knowledge check</small><h1>Test your skills</h1>
+<form class="panel" id="quiz">
+<progress max="5" value="0" aria-label="Questions answered"></progress>
+<p id="count"></p><fieldset><legend tabindex="-1"></legend><div id="choices"></div></fieldset>
+<p role="status"></p><button class="btn">Check answer</button>
+</form></div>
+</main>
+<footer><div class="wrap bar"><strong>CyberWise</strong><span>BCSL504 Web Technology Lab</span></div></footer>
+<script src="assets/quiz.js"></script></body>
+</html>
